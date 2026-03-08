@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automobile Workshop Management System - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">AutoWorkshop</div>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="pages/vehicle_search.html">Vehicle Entry</a></li>
+                <li><a href="pages/add_customer.html">Customer</a></li>
+                <li><a href="pages/create_service.html">Create Service</a></li>
+                <li><a href="pages/service_history.html">Service History</a></li>
+                <li><a href="pages/billing.html">Billing</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="text-align: center; color: #06ab81; margin-bottom: 2rem;">Workshop Management Dashboard</h1>
+
+        <div class="dashboard-cards">
+            <div class="dashboard-card" onclick="window.location.href='pages/vehicle_search.html'">
+                <i class="fas fa-search"></i>
+                <h3>Vehicle Entry</h3>
+                <p>Search and manage vehicle information</p>
+            </div>
+
+            <div class="dashboard-card" onclick="window.location.href='pages/add_customer.html'">
+                <i class="fas fa-user-plus"></i>
+                <h3>Customer Management</h3>
+                <p>Add and manage customer details</p>
+            </div>
+
+            <div class="dashboard-card" onclick="window.location.href='pages/create_service.html'">
+                <i class="fas fa-tools"></i>
+                <h3>Create Service Record</h3>
+                <p>Create new service entries</p>
+            </div>
+
+            <div class="dashboard-card" onclick="window.location.href='pages/service_history.html'">
+                <i class="fas fa-history"></i>
+                <h3>Service History</h3>
+                <p>View service records and history</p>
+            </div>
+
+            <div class="dashboard-card" onclick="window.location.href='pages/billing.html'">
+                <i class="fas fa-receipt"></i>
+                <h3>Billing</h3>
+                <p>Generate bills and invoices</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

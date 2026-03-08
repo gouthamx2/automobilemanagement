@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Search - Automobile Workshop Management System</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">AutoWorkshop</div>
+            <ul>
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="vehicle_search.html">Vehicle Entry</a></li>
+                <li><a href="add_customer.html">Customer</a></li>
+                <li><a href="create_service.html">Create Service</a></li>
+                <li><a href="service_history.html">Service History</a></li>
+                <li><a href="billing.html">Billing</a></li>
+                <li><a href="../login.html">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="text-align: center; color: #ff7a00; margin-bottom: 2rem;">Vehicle Search</h1>
+
+        <div class="card">
+            <h2>Search Vehicle</h2>
+            <div class="form-group">
+                <label for="vehicleNumber">Enter Vehicle Number</label>
+                <input type="text" id="vehicleNumber" placeholder="e.g., KA01AB1234">
+            </div>
+            <button id="searchBtn" class="btn">Search</button>
+        </div>
+
+        <div id="customerDetails"></div>
+
+        <div id="serviceHistory"></div>
+
+        <div id="notFound" style="display: none;" class="card">
+            <p>Vehicle not found. Register new customer.</p>
+            <a href="add_customer.html" class="btn">Add New Customer</a>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

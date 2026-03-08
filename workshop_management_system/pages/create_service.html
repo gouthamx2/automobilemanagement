@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Service - Automobile Workshop Management System</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">AutoWorkshop</div>
+            <ul>
+                <li><a href="../index.html">Dashboard</a></li>
+                <li><a href="vehicle_search.html">Vehicle Entry</a></li>
+                <li><a href="add_customer.html">Customer</a></li>
+                <li><a href="create_service.html">Create Service</a></li>
+                <li><a href="service_history.html">Service History</a></li>
+                <li><a href="billing.html">Billing</a></li>
+                <li><a href="../login.html">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1 style="text-align: center; color: #ff7a00; margin-bottom: 2rem;">Create Service Record</h1>
+
+        <div class="card">
+            <h2>Service Details</h2>
+            <form id="createServiceForm">
+                <div class="form-group">
+                    <label for="serviceVehicleNumber">Vehicle Number</label>
+                    <input type="text" id="serviceVehicleNumber" name="serviceVehicleNumber" required>
+                </div>
+                <div class="form-group">
+                    <label for="mechanic">Mechanic</label>
+                    <select id="mechanic" name="mechanic" required>
+                        <option value="">Select Mechanic</option>
+                        <option value="Rahul">Rahul</option>
+                        <option value="Manoj">Manoj</option>
+                        <option value="Akash">Akash</option>
+                        <option value="Suresh">Suresh</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="serviceType">Service Type</label>
+                    <input type="text" id="serviceType" name="serviceType" required>
+                </div>
+                <div class="form-group">
+                    <label for="serviceDate">Service Date</label>
+                    <input type="date" id="serviceDate" name="serviceDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="status">Status</label>
+                    <select id="status" name="status" required>
+                        <option value="">Select Status</option>
+                        <option value="Pending">Pending</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Create Service</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
